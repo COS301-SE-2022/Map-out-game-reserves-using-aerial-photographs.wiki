@@ -1,6 +1,4 @@
-# Meeting Minutes
-
-## Meeting #1
+# Meeting #1
 Introductory meeting with clients
 
 4 May 2022 [15:00 - 15:52]
