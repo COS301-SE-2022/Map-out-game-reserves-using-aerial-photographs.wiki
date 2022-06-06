@@ -77,7 +77,7 @@ EPI USE representatives: Francois Maass, Mvuyisi Scheepers
 # Meeting #2
 Meeting with lecturer mentor & client
 
-20 May 2022 [12:45 - 14:00]
+20 May 2022 [12:45 - 13:34]
 
 Hosted/Recorded by: Ben Pietersen
 
@@ -146,5 +146,63 @@ Minutes Compiled by: Zoe Liebenberg
 * Current drone footage is not from a birds' eye view
 * Currently have video splitting in Python. Will need to convert it to JavaScript
 * Get our own drone footage so we can try do it ourselves
-  
 
+# Meeting #3
+Meeting with client
+
+3 June 2022 [12:30 - 13:22]
+
+Hosted/Recorded by: Ben Pietersen
+
+Minutes Compiled by: Zoe Liebenberg
+
+**Attendees**:
+* Ben Pietersen
+* Chiara Goncalves
+* Dylan Pietersen
+* Zoe Liebenberg
+ 
+**Discussion points**:
+* Using PostgreSQL for database
+* Architectural design
+  * Server will be hosted in a lambda function
+  * Object recognition and stitching will be in a lambda function
+  * NestJS server API backend (to do auth)
+  * Angular frontend
+  * With the API, we will make a call to the lambda function to get the results of that using Python to do the processing
+  * Hosting of NestJS server: AWS
+    * Cannot be hosted through a lambda function, will need to set up a bucket
+    * Having Python on Flask and NestJS set up separately may become complicated. Makes more sense to have 1 server to do all the processing all built into lambda functions. We will then only need the lambda function set up
+* To do the auth: currently using the database and JWT
+
+**Advice from our client for our architecture of the application:**
+* Database will be hosted on AWS
+* The server-less functions (lambda functions) can be as many as we want 
+  * Auth specifically: url does not need to be authenticated to sign in
+    * We will be sent a username and password, we will then need to check the database
+    * In this way, we will not need NestJS to set up any of this. The logic will be set up in the server-less function
+  * Another server-less function that does image stitching
+  * etc
+* Take current code and run it in server-less function
+* Set up database connection in server-less function
+* Login call from API
+  * Trigger: how it connects
+* Microservices approach
+* Event-driven
+* Angular service physically makes a POST request to the lambda function
+* It is possible to call other lambda functions within a lambda function
+* Can have 1 API gateway which directs to the lambda functions
+* Will be difficult to migrate to just using lambda functions for the next demo
+  * For now, do all code locally and test on NestJS then when we want to deploy, deploy the entire server
+* NestJS is basically a framework on how a nodeJS server is set up but we do not have to use resolvers and gateways
+* Keeps API separate from the backend but still running on the same server
+* All the functions can be written in Python and this will deploy to AWS server which will then run on Lambda
+* Do development locally and then do hosting
+* Firebase 
+  * Has everything needed in terms of functionality
+  * More simple than AWS
+  * Authentication is already built
+  * Able to do direct reads of the database from the Angular UI. Authentication doesn't have to go through a backend server 
+* Look at Epi Use website for colours
+* Will need to decide on a technology and let Jason know
+* No problem with running the application locally. Only problem is with the actual demo
