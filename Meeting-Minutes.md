@@ -206,3 +206,40 @@ Minutes Compiled by: Zoe Liebenberg
 * Look at Epi Use website for colours
 * Will need to decide on a technology and let Jason know
 * No problem with running the application locally. Only problem is with the actual demo
+
+# Meeting #4
+Meeting with lecturer mentor
+
+6 June 2022 [10:00 - 10:13]
+
+Hosted/Recorded by: Ben Pietersen
+
+Minutes Compiled by: Zoe Liebenberg
+
+**Attendees**:
+* Ben Pietersen
+* Chiara Goncalves
+* Dylan Pietersen
+* Dylan Spies
+* Steven Schormann
+* Zoe Liebenberg
+
+**Discussion points**:
+* Pitched the idea of going server-less 
+  * Not enough usage of the API as a standalone app to host it monthly (from the client's perspective)
+  * We were not aware of this suggestion so it becomes more of a rewrite than a migration
+* From lecturer's point of view: 
+  * As long as the architecture is still built well and we give good justification for why it is server-less
+  * Time-frame: we will not have enough time to do it for the next demo
+  * Do not prioritise this change. Look at user cases first and then we can look at migration. We do not have enough time for the big migration
+  * Could be done for demo 3
+  * Might be a bigger task to migrate later on. Build from here on out with an intention for migration
+  * Do everything diagram-atically first 
+  * It is okay to demo locally. It must just be demoed from the master branch
+* Still need to set up S3 bucket
+* Have not had any regressions other than code coverage 
+* Code coverage should be around 40%. If it is around 50%-60%, we are doing well
+* User manual example posted on ClickUp
+  * Start with explanation of what the project is and does
+  * Walk through of UI and what everything does
+  * Adding FAQ at the bottom for additional use cases
