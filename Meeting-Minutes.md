@@ -73,3 +73,78 @@ EPI USE representatives: Francois Maass, Mvuyisi Scheepers
 * The maximum amount of time for the system to process small images to develop the large image must be a maximum of 1 hour
 * We will need to submit a dashboard of the progress of the project on a weekly basis
 * Ben will need to set up a recurring meeting ever second Friday. Preferably not between 10 and 12
+
+# Meeting #2
+Meeting with lecturer mentor & client
+
+20 May 2022 [12:45 - 14:00]
+
+Hosted/Recorded by: Ben Pietersen
+
+Minutes Compiled by: Zoe Liebenberg
+
+**Attendees**:
+* Ben Pietersen
+* Chiara Goncalves
+* Dylan Pietersen
+* Steven Schormann
+* Zoe Liebenberg
+ 
+**Discussion points**:
+* We first discussed with our lecturer mentor where we should be and pitched our potential use cases for demo 2 to him
+* Use cases
+  * 5 use cases with 2 being core requirements
+  * The 2 must be used by the end user 
+  * Core requirements: image stitching, video into images and map grid
+  * Other requirements: registration link (email), fleshing out UI (accounts page, image catalogue)
+  * Will need to justify the use cases properly
+  * Each use case needs to have a use case diagram
+* We then spoke to our client 
+* Images: upload a file with the name of the image, longitude, latitude, altitude (drone images naturally come with this information but drone videos do not), date 
+* Application should take in images 
+* It will be nice to have a video and images are taken from the video (functionality already complete)
+* Overlaying new images over old images
+* Image stitching
+  * OpenCV in Python, or
+  * Tensorflow 
+    * Run on client side
+    * Preferably not
+  * If done on server side, the file uploads will be quite big so to increase time efficiency split the video into images locally and then upload the videos
+  * Time is not a priority as of yet
+  * Rules can be set up where the file is old and is already been processed it can be deleted over time
+  * On server side: instead of rendering and image splitting, we can change the format to be .h27 video for compression
+* File storage
+  * Amazon S3 (needs credit card; using Ben's for now)
+    * 30 GB free
+    * 2 TB over the limit for a month is $5
+* Split up videos client side and save images in S3 bucket to save costs
+* Map building on server side
+* Technologies to set up server
+  * NodeJS
+  * SAP (do not have access to SAP)
+  * Python ad JS (easy to use)
+  * Lambda functions in S3
+    * Pay as you use
+    * Upload images to bucket, set processes on the lambda functions that will set up a trigger when the bucket takes in an image and the trigger executes code to process the images
+    * Can run Python, Java, NodeJS
+  * Firebase might be slightly easier than S3 
+    * Firebase Cloud functions are server-less functions
+  * Hosting on (application that cannot be remembered by the client)
+* Lambda functions can only execute for a maximum of 30 minutes which will be an issue if the map building takes longer (check how long it takes to make the map)
+* Can run the project locally for as long as possible
+* Main priority is mapping images together. The client is not prioritizing technologies used. Hosting should be done at a later stage
+* Images have coordinate metadata whereas videos do not
+* Map collections: albums of maps that contain specific features (fires, rhinos, etc)
+  * This is an extra feature
+* User story:
+  * User will upload the video
+  * The application will split the video into images
+  * The user can go back to the image catalogue and see all the images from their video in a folder
+  * The user can select a folder, click run processing and then the images will build a map
+* Will need to change the colours
+* Possible outing with the entire team to fly the drone
+* Current drone footage is not from a birds' eye view
+* Currently have video splitting in Python. Will need to convert it to JavaScript
+* Get our own drone footage so we can try do it ourselves
+  
+
