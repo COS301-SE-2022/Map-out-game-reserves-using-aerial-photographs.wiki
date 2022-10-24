@@ -6,8 +6,11 @@ This guide covers the prerequisites, the installation and the deployment of the 
 
 ## Recommended Hardware Requirements
 > Operating System: Microsoft Windows 10 x64
+
 > Processor speed: 2.0GHz or more
+
 > RAM: 16GB
+
 > Hard disk capacity: 10GB minimum
 
 ## Deployment Diagram
