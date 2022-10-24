@@ -21,6 +21,7 @@ The Architecture will follow an amalgamation of:
 
 ## Documentation Links
 All previous versions of our Architectural Design Specification documents can be found below:
+
 [Version 1](https://drive.google.com/file/d/1e-WkXni-e-zc_NSjDJw0AZE73m-PvhV-/view?usp=sharing)
 
 [Version 2](https://drive.google.com/file/d/1UlkzT1v6qDIlQyOasSALRpOcDg4wKJ_m/view?usp=sharing)
