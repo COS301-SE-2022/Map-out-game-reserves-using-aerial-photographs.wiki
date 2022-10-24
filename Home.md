@@ -10,7 +10,6 @@ Drones allow for a more up-to-date set of images of a landscape, this allows muc
 ***
 
 ### Built with:
-Angular AmazonAWS AmazonDynamo Cypress Docker GitHub GraphQL HTML Jasmine Latex Linux npm Python Tensorflow TypeScript VSCode
 [![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
 [![AmazonAWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
 [![AmazonDynamo](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)](https://aws.amazon.com/dynamodb/)
