@@ -6,16 +6,8 @@ Nature conservation and anti-poaching initiatives are major focus areas in our s
 Drones allow for a more up-to-date set of images of a landscape, this allows much higher temporal resolution and can help mitigate many issues currently faced in conservation. A key mission in the project will be that of tracking changes in an area over time, so a large part of the project will be focused on optimising that core functionality.
 
 
-The Project Playbook can be found here:
 
-Repository Documentation:
+***
 
-Hosting Documentation:
-
-Specifications:
-
-Manuals:
-
-FAQ:
-
-
+### Built with:
+Angular AmazonAWS AmazonDynamo Cypress Docker GitHub GraphQL HTML Jasmine Latex Linux npm Python Tensorflow TypeScript VSCode
