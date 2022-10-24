@@ -10,5 +10,5 @@ All previous versions of our Testing Policy documents can be found below:
 ### Testing Policy Documentation
 [Version 1](https://drive.google.com/file/d/14KkR0f4AuC5RZoLq2AsKeueJmQP98SJU/view?usp=sharing)
 
-### Usability Testing Documentation
+### Usability Testing
 [Usability Testing Report](https://drive.google.com/file/d/1R8TrPcGpWbl2KEseGJzFpM8hXl21ErYh/view?usp=sharing)
